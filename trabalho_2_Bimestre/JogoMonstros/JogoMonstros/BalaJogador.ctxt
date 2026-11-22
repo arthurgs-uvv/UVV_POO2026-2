@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=BalaJogador
+comment0.text=Tiro\ do\ jogador\:\ sempre\ reto\ para\ a\ direita;\ acerta\ qualquer\ Inimigo\ (tipo\ abstrato).
+comment1.params=dano
+comment1.target=BalaJogador(double)
+comment2.params=
+comment2.target=boolean\ tentarAcertar()
+numComments=3

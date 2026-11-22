@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=ItemColetavel
+comment0.text=\r\n\ FAM\u00CDLIA\ 3\ (abstrata)\:\ itens\ colet\u00E1veis.\r\n\ ItemColetavel\ ->\ ItemVida\ |\ ItemMunicao\r\n
+comment1.params=imagem
+comment1.target=ItemColetavel(greenfoot.GreenfootImage)
+comment2.params=jogador
+comment2.target=void\ aplicarEfeito(Jogador)
+comment2.text=Efeito\ espec\u00EDfico\ de\ cada\ item\ (polimorfismo).
+comment3.params=
+comment3.target=void\ act()
+numComments=4

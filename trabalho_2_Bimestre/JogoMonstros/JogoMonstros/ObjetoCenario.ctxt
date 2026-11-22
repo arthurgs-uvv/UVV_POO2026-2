@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=ObjetoCenario
+comment0.text=\r\n\ Peda\u00E7o\ (tile)\ do\ fundo,\ do\ tamanho\ da\ tela.\ Dois\ tiles\ lado\ a\ lado\ rolam\ para\ a\ esquerda\r\n\ na\ velocidade\ do\ jogador\ e,\ ao\ sair\ da\ tela,\ voltam\ para\ a\ direita\:\ o\ cen\u00E1rio\ nunca\ acaba.\r\n
+comment1.params=imagem
+comment1.target=ObjetoCenario(greenfoot.GreenfootImage)
+comment2.params=
+comment2.target=double\ getPosicao()
+comment3.params=x
+comment3.target=void\ definirPosicao(double)
+comment4.params=valor
+comment4.target=void\ setOpacidade(int)
+comment5.params=
+comment5.target=void\ act()
+numComments=6

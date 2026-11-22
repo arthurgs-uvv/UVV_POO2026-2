@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=PainelHUD
+comment0.text=HUD\:\ vida,\ muni\u00E7\u00E3o,\ pontua\u00E7\u00E3o/combo,\ fase,\ barra\ do\ boss\ e\ avisos.
+comment1.params=mundo
+comment1.target=PainelHUD(MundoJogo)
+comment2.params=texto
+comment2.target=void\ mostrarAviso(java.lang.String)
+comment3.params=
+comment3.target=void\ act()
+comment4.params=img\ x\ y\ w\ h\ pct\ cor
+comment4.target=void\ barra(greenfoot.GreenfootImage,\ int,\ int,\ int,\ int,\ double,\ greenfoot.Color)
+numComments=5

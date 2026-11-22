@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Placar
+comment0.text=Delega\u00E7\u00E3o\:\ c\u00E1lculo\ de\ pontua\u00E7\u00E3o\ e\ combo.
+comment1.params=
+comment1.target=int\ getPontos()
+comment2.params=
+comment2.target=int\ getCombo()
+comment3.params=inimigo
+comment3.target=void\ registrarAbate(Inimigo)
+comment4.params=
+comment4.target=void\ atualizar()
+numComments=5

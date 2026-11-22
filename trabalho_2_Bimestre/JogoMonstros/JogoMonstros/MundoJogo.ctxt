@@ -1,0 +1,29 @@
+#BlueJ class context
+comment0.target=MundoJogo
+comment0.text=\r\n\ Mundo\ principal.\ [POO\:\ Composi\u00E7\u00E3o]\ possui,\ durante\ toda\ a\ sua\ vida\:\r\n\ Jogador,\ Cenario\ (lista\ de\ decorativos),\ PainelHUD,\ GerenciadorFases,\ GerenciadorAudio\ e\ Placar.\r\n\ O\ mundo\ s\u00F3\ coordena\ o\ estado\ da\ partida;\ o\ resto\ \u00E9\ delegado.\r\n
+comment1.params=
+comment1.target=MundoJogo()
+comment10.params=
+comment10.target=GerenciadorFases\ getFases()
+comment11.params=
+comment11.target=GerenciadorAudio\ getAudio()
+comment12.params=
+comment12.target=Placar\ getPlacar()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ iniciar()
+comment4.params=venceu
+comment4.target=void\ terminarJogo(boolean)
+comment5.params=
+comment5.target=double\ getVelocidadeCenario()
+comment5.text=Velocidade\ com\ que\ o\ cen\u00E1rio\ rola\ para\ a\ esquerda\ (\=\ velocidade\ com\ que\ o\ jogador\ "anda").
+comment6.params=
+comment6.target=EstadoJogo\ getEstado()
+comment7.params=
+comment7.target=Jogador\ getJogador()
+comment8.params=
+comment8.target=Cenario\ getCenario()
+comment9.params=
+comment9.target=PainelHUD\ getHud()
+numComments=13

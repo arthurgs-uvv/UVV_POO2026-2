@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=ItemMunicao
+comment1.params=
+comment1.target=ItemMunicao()
+comment2.params=jogador
+comment2.target=void\ aplicarEfeito(Jogador)
+numComments=3

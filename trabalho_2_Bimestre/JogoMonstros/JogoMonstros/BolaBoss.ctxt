@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=BolaBoss
+comment0.text=Proj\u00E9til\ do\ Boss\:\ acerta\ o\ Jogador.
+comment1.params=angulo\ dano
+comment1.target=BolaBoss(double,\ double)
+comment2.params=
+comment2.target=boolean\ tentarAcertar()
+numComments=3

@@ -1,0 +1,25 @@
+MONSTROS DA ESTRADA - Trabalho de POO (Greenfoot)
+
+COMO ABRIR
+1. Extraia o .zip e abra o Greenfoot > Scenario > Open, escolhendo a pasta JogoMonstros.
+2. Se alguma classe nao aparecer no diagrama, use Edit > Import Class e selecione os arquivos .java faltantes.
+3. Compile (Ctrl+K) e execute. Classe principal: MundoJogo.
+
+CONTROLES
+Direita / D : avancar mais rapido        Esquerda / A : andar devagar e recuar na tela (nunca para)
+W / seta para cima : pular               S / seta para baixo : agachar
+ESPACO : atirar (sempre em linha reta)
+ENTER: iniciar / jogar novamente
+
+DICAS
+- Tiro em pe passa por cima da pantera: agache para acerta-la (ou pule por cima dela).
+- A bola do boss vai reta: desvie pulando ou agachando.
+
+CENARIOS (um por fase)
+Fase 1 cidade | Fase 2 floresta | Fase 3 floresta escura | Fase 4 mansao (boss).
+O fundo rola sem parar e troca com um fade ao mudar de fase.
+
+OBSERVACOES
+- Personagens e fundos: PNGs da pasta images/. Projeteis e itens sao desenhados por codigo (classe Sprites).
+- Os sons ficam na pasta sounds/; se faltar algum, o jogo continua normalmente.
+- docs/Diagrama_UML.pdf e a base do diagrama de classes.

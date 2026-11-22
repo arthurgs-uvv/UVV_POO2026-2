@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=GerenciadorFases
+comment0.text=\r\n\ Delega\u00E7\u00E3o/Composi\u00E7\u00E3o\:\ controla\ fases,\ gera\u00E7\u00E3o\ de\ inimigos\ e\ vit\u00F3ria.\r\n\ Fases\ 1-3\:\ abates\ para\ avan\u00E7ar\ |\ Fase\ 4\:\ Boss\ (vit\u00F3ria\ ao\ derrot\u00E1-lo).\r\n
+comment1.params=mundo
+comment1.target=GerenciadorFases(MundoJogo)
+comment2.params=
+comment2.target=int\ getFaseAtual()
+comment3.params=
+comment3.target=int\ getAbatesNaFase()
+comment4.params=
+comment4.target=void\ atualizar()
+comment5.params=inimigo
+comment5.target=void\ gerar(Inimigo)
+comment6.params=
+comment6.target=Inimigo\ sortearInimigo()
+comment7.params=inimigo
+comment7.target=void\ registrarAbate(Inimigo)
+comment8.params=
+comment8.target=void\ avancarFase()
+numComments=9

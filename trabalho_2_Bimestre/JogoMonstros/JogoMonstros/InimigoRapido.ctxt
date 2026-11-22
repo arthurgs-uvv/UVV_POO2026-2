@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=InimigoRapido
+comment0.text=Inimigo\ 2\:\ mesma\ dire\u00E7\u00E3o,\ bem\ mais\ r\u00E1pido\ e\ menor;\ 20%\ de\ chance\ de\ esquivar.
+comment1.params=
+comment1.target=InimigoRapido()
+comment2.params=
+comment2.target=void\ executarAcao()
+comment3.params=valor
+comment3.target=void\ receberDano(double)
+numComments=4

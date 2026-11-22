@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=InimigoVoador
+comment0.text=Inimigo\ 3\:\ nasce\ no\ alto\ \u00E0\ direita\ e\ mergulha\ em\ dire\u00E7\u00E3o\ ao\ jogador\ (kamikaze).
+comment1.params=
+comment1.target=InimigoVoador()
+comment2.params=
+comment2.target=int\ getYInicial()
+comment3.params=
+comment3.target=void\ executarAcao()
+numComments=4

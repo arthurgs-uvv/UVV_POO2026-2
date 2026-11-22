@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Cenario
+comment0.text=\r\n\ Composi\u00E7\u00E3o\:\ o\ mundo\ possui\ um\ Cenario,\ que\ possui\ a\ lista\ de\ tiles\ (ObjetoCenario)\ do\ fundo.\r\n\ Cada\ tile\ \u00E9\ a\ imagem\ do\ ambiente;\ o\ segundo\ \u00E9\ a\ mesma\ imagem\ espelhada,\ o\ que\ garante\ emenda\ perfeita.\r\n\ Ao\ mudar\ de\ fase\ o\ fundo\ escurece,\ troca\ de\ ambiente\ e\ volta\ a\ clarear.\r\n
+comment1.params=mundo\ inicial
+comment1.target=Cenario(MundoJogo,\ Ambiente)
+comment2.params=
+comment2.target=java.util.List\ getObjetos()
+comment3.params=
+comment3.target=Ambiente\ getAmbiente()
+comment4.params=novo
+comment4.target=void\ trocarAmbiente(Ambiente)
+comment5.params=
+comment5.target=void\ atualizar()
+comment5.text=Chamado\ a\ cada\ ciclo\ pelo\ mundo\:\ conduz\ a\ transi\u00E7\u00E3o\ (escurece,\ troca,\ clareia).
+comment6.params=
+comment6.target=void\ trocarTiles()
+comment7.params=valor
+comment7.target=void\ definirOpacidade(int)
+comment8.params=amb\ espelhado\ x
+comment8.target=ObjetoCenario\ criarTile(Ambiente,\ boolean,\ double)
+numComments=9

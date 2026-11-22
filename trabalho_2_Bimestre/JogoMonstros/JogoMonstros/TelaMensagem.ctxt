@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=TelaMensagem
+comment0.text=Tela\ cheia\ transl\u00FAcida\ usada\ no\ in\u00EDcio,\ na\ vit\u00F3ria\ e\ na\ derrota.
+comment1.params=titulo\ linhas\ cor
+comment1.target=TelaMensagem(java.lang.String,\ java.lang.String[],\ greenfoot.Color)
+numComments=2

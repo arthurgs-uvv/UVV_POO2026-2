@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=GerenciadorAudio
+comment0.text=Delega\u00E7\u00E3o\:\ toda\ a\ l\u00F3gica\ de\ som\ fica\ aqui.\ Falta\ de\ arquivo\ nunca\ derruba\ o\ jogo.
+comment1.params=
+comment1.target=boolean\ isAtivo()
+comment2.params=ativo
+comment2.target=void\ setAtivo(boolean)
+comment3.params=arquivo
+comment3.target=void\ tocar(java.lang.String)
+numComments=4

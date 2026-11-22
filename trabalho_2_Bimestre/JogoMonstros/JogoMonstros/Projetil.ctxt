@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Projetil
+comment0.text=\r\n\ FAM\u00CDLIA\ 2\ (abstrata)\:\ proj\u00E9teis.\r\n\ Projetil\ ->\ BalaJogador\ |\ BolaBoss\r\n
+comment1.params=angulo\ velocidade\ dano\ imagem
+comment1.target=Projetil(double,\ double,\ double,\ greenfoot.GreenfootImage)
+comment2.params=
+comment2.target=double\ getDano()
+comment3.params=dano
+comment3.target=void\ setDano(double)
+comment4.params=
+comment4.target=double\ getVelocidade()
+comment5.params=v
+comment5.target=void\ setVelocidade(double)
+comment6.params=
+comment6.target=boolean\ tentarAcertar()
+comment6.text=Cada\ proj\u00E9til\ define\ quem\ ele\ acerta\ e\ como\ (polimorfismo).\ Retorna\ true\ se\ acertou.
+comment7.params=
+comment7.target=void\ act()
+numComments=8

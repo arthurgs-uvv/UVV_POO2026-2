@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=Boss
+comment0.text=Inimigo\ 4\:\ chefe.\ Entra\ na\ tela,\ patrulha,\ atira\ bolas\ de\ energia\ e\ enfurece\ com\ menos\ de\ 50%\ de\ vida.
+comment1.params=
+comment1.target=Boss()
+comment2.params=
+comment2.target=boolean\ isChefe()
+comment3.params=valor
+comment3.target=void\ receberDano(double)
+comment4.params=
+comment4.target=void\ executarAcao()
+comment5.params=
+comment5.target=boolean\ enfurecido()
+comment6.params=
+comment6.target=void\ patrulhar()
+comment7.params=
+comment7.target=void\ atirar()
+numComments=8
